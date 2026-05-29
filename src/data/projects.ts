@@ -1,0 +1,53 @@
+export const projects = [
+  {
+    title: 'Portfolio Platform',
+    slug: 'portfolio-platform',
+    type: 'Web App',
+    summary:
+      'A personal portfolio system focused on readable case studies, responsive layout, and fast static delivery.',
+    role: 'Design and frontend development',
+    year: '2026',
+    coverImage: '',
+    techStack: ['React', 'TypeScript', 'Tailwind CSS'],
+    highlights: [
+      'Structured content around role, process, and outcomes.',
+      'Built reusable cards, tags, and timeline sections.',
+    ],
+    demoUrl: 'https://example.com/',
+    sourceUrl: 'https://github.com/',
+    caseStudyUrl: '',
+    featured: true,
+  },
+  {
+    title: 'Analytics Dashboard',
+    slug: 'analytics-dashboard',
+    type: 'SaaS',
+    summary:
+      'A compact dashboard concept for monitoring product metrics and operational health.',
+    role: 'Frontend architecture and UI implementation',
+    year: '2025',
+    coverImage: '',
+    techStack: ['React', 'Charts', 'Accessibility'],
+    highlights: ['Designed scannable metric cards.', 'Added keyboard-friendly controls.'],
+    demoUrl: 'https://example.com/',
+    sourceUrl: '',
+    caseStudyUrl: '',
+    featured: true,
+  },
+  {
+    title: 'Component Library',
+    slug: 'component-library',
+    type: 'Design System',
+    summary:
+      'Reusable UI primitives for buttons, forms, cards, navigation, and content presentation.',
+    role: 'Component API design and documentation',
+    year: '2025',
+    coverImage: '',
+    techStack: ['TypeScript', 'Tailwind CSS', 'Storybook'],
+    highlights: ['Created consistent focus states.', 'Reduced duplicated UI code.'],
+    demoUrl: 'https://example.com/',
+    sourceUrl: 'https://github.com/',
+    caseStudyUrl: '',
+    featured: true,
+  },
+]
